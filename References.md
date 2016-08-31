@@ -1,0 +1,14 @@
+Government
+----------
+[Department of Defense: Expanding the Use of Electronic Voting Technology for UOCAVA Citizens](https://www.fvap.gov/uploads/FVAP/Reports/ivas2007.pdf)
+
+[A comment on the May 2007 DoD report on Voting Technologies for UOCAVA Citizens](http://www.umic.pt/images/stories/publicacoes1/SERVE_Jr_v5.3.pdf)
+
+[Independent Review Final Report for the Interim Voting Assistance System (IVAS)](https://www.verifiedvoting.org/wp-content/uploads/2012/10/IVAS_FINAL.pdf)
+
+Independent
+-----------
+[Online Voting: Rewards and Risks](http://www.atlanticcouncil.org/images/publications/Online_Voting_Rewards_and_Risks.pdf)
+
+[Voting: What Is; What Could Be](http://vote.caltech.edu/documents/153/voting_what_is_what_could_be.pdf)
+
