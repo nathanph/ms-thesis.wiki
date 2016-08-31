@@ -6,6 +6,31 @@ Government
 
 [Independent Review Final Report for the Interim Voting Assistance System (IVAS)](https://www.verifiedvoting.org/wp-content/uploads/2012/10/IVAS_FINAL.pdf)
 
+[To Assure Pride and Confidence in the Electoral Process.](https://www.verifiedvoting.org/wp-content/uploads/2012/10/NCFER_2001.pdf)
+
+[Elections: Perspectives on Activities and Challenges Across the Nation](http://www.gao.gov/new.items/d023.pdf)
+
+[A Threat Analysis on UOCAVA Voting Systems](http://www.nist.gov/itl/vote/upload/uocava-threatanalysis-final.pdf)
+
+[Security Considerations for Remote Electronic UOCAVA Voting System](http://www.nist.gov/itl/vote/upload/NISTIR-7700-feb2011.pdf)
+
+[Attacking the Washington, D.C. Internet Voting System](https://jhalderm.com/pub/papers/dcvoting-fc12.pdf)
+
+[Recommendations Report to the Legislative Assembly of British Columbia](https://www.verifiedvoting.org/wp-content/uploads/2014/10/CA-BC-2014-recommendations-final-report.pdf)
+
+[Internet Voting for Persons with Disabilities — Security Assessment of Vendor Proposals](https://www.verifiedvoting.org/wp-content/uploads/2014/09/Canada-2014-01543-security-report.pdf)
+
+
+Research
+--------
+[Report of the National Workshop on Internet Voting: Issues and Research Agenda](https://www.verifiedvoting.org/wp-content/uploads/2012/09/NSFInternetVotingReport.pdf)
+
+[A Security Analysis of the Secure Electronic Registration and Voting Experiment](http://euro.ecom.cmu.edu/program/courses/tcr17-803/MinorityPaper.pdf)
+
+
+
+
+
 Independent
 -----------
 [Online Voting: Rewards and Risks](http://www.atlanticcouncil.org/images/publications/Online_Voting_Rewards_and_Risks.pdf)
@@ -13,6 +38,7 @@ Independent
 [Voting: What Is; What Could Be](http://vote.caltech.edu/documents/153/voting_what_is_what_could_be.pdf)
 
 *[Google Votes: A Liquid Democracy Experiment on a Corporate Social Network]()
+
 
 Blockchain
 ----------
@@ -23,7 +49,4 @@ Blockchain
 
 *[Liquid Democracy: True Democracy for the 21st Century]()
 
-[To Assure Pride and Confidence in the Electoral Process.](https://www.verifiedvoting.org/wp-content/uploads/2012/10/NCFER_2001.pdf)
-
-[Elections: Perspectives on Activities and Challenges Across the Nation](http://www.gao.gov/new.items/d023.pdf)
 
