@@ -4,7 +4,7 @@
 
 By [Robert Nozick](http://www.fas.harvard.edu/~phildept/html/faculty_pages_7.html).
  
-From Anarchy, State, and Utopia, 290-292 (1974), winner of a [National Book Award](http://www.publishersweekly.com/NBF/docs/awards.html) in 1975
+From *Anarchy, State, and Utopia*, 290-292 (1974), winner of a [National Book Award](http://www.publishersweekly.com/NBF/docs/awards.html) in 1975
 
 ***
 
