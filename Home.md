@@ -8,7 +8,7 @@ From Anarchy, State, and Utopia, 290-292 (1974), winner of a [National Book Awar
 
 ***
 
-"Consider the following sequence of cases... and imagine it is about you.
+*Consider the following sequence of cases... and imagine it is about you.*
 
 1. There is a slave completely at the mercy of his brutal master's whims. He often is cruelly beaten, called out in the middle of the night, and so on.
 
@@ -24,8 +24,9 @@ From Anarchy, State, and Utopia, 290-292 (1974), winner of a [National Book Awar
 
 7. Though still not having the vote, you are at liberty (and are given the right) to enter into the discussions of the 10,000, to try to persuade them to adopt various policies and to treat you and themselves in a certain way. They then go off to vote to decide upon policies covering the vast range of their powers.
 
+
 8. In appreciation of your useful contributions to discussion, the 10,000 allow you to vote if they are deadlocked; they commit themselves to this procedure. After the discussion you mark your vote on a slip of paper, and they go off and vote. In the eventuality that they divide evenly on some issue, 5,000 for and 5,000 against, they look at your ballot and count it in. This has never yet happened; they have never yet had occasion to open your ballot. (A single master also might commit himself to letting his slave decide any issue concerning him about which he, the master, was absolutely indifferent.)
 
 9. They throw your vote in with theirs. If they are exactly tied your vote carries the issue. Otherwise it makes no difference to the electoral outcome.
 
-The question is: which transition from case 1 to case 9 made it no longer the tale of a slave?"
+*The question is: which transition from case 1 to case 9 made it no longer the tale of a slave?*
