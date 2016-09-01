@@ -1,7 +1,5 @@
 # The Tale of the Slave
 
-***
-
 By [Robert Nozick](http://www.fas.harvard.edu/~phildept/html/faculty_pages_7.html).
  
 From *Anarchy, State, and Utopia*, 290-292 (1974), winner of a [National Book Award](http://www.publishersweekly.com/NBF/docs/awards.html) in 1975
@@ -21,6 +19,8 @@ From *Anarchy, State, and Utopia*, 290-292 (1974), winner of a [National Book Aw
 5. The master allows his slaves to go off and work in the city (or anywhere they wish) for wages. He requires only that they send back to him three-sevenths of their wages. He also retains the power to recall them to the plantation if some emergency threatens his land; and to raise or lower the three-sevenths amount required to be turned over to him. He further retains the right to restrict the slaves from participating in certain dangerous activities that threaten his financial return, for example, mountain climbing, cigarette smoking.
 
 6. The master allows all of his 10,000 slaves, except you, to vote, and the joint decision is made by all of them. There is open discussion, and so forth, among them, and they have the power to determine to what uses to put whatever percentage of your (and their) earnings they decide to take; what activities legitimately may be forbidden to you, and so on.
+
+   ***
 
 7. Though still not having the vote, you are at liberty (and are given the right) to enter into the discussions of the 10,000, to try to persuade them to adopt various policies and to treat you and themselves in a certain way. They then go off to vote to decide upon policies covering the vast range of their powers.
 
