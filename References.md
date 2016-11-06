@@ -20,6 +20,9 @@ Government
 
 [Internet Voting for Persons with Disabilities — Security Assessment of Vendor Proposals](https://www.verifiedvoting.org/wp-content/uploads/2014/09/Canada-2014-01543-security-report.pdf)
 
+[The Future of Voting: End-to-end Verifiable Internet Voting - 2015]
+(https://www.usvotefoundation.org/sites/default/files/E2EVIV_full_report.pdf)
+
 
 Research
 --------
