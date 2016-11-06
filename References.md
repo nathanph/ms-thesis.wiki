@@ -50,3 +50,7 @@ Blockchain
 *[Liquid Democracy: True Democracy for the 21st Century]()
 
 
+Books
+-----
+[Steal This Vote]
+(https://www.amazon.com/gp/product/1560256761/)
