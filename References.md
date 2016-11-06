@@ -58,4 +58,4 @@ Books
 Videos
 ------
 [Internet Voting: Wishful Thinking?]
-(https://www.youtube.com/watch?v=Jtzfxu8kvU0
+(https://www.youtube.com/watch?v=Jtzfxu8kvU0)
