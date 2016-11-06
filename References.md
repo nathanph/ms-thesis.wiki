@@ -27,8 +27,8 @@ Research
 
 [A Security Analysis of the Secure Electronic Registration and Voting Experiment](http://euro.ecom.cmu.edu/program/courses/tcr17-803/MinorityPaper.pdf)
 
-
-
+[Security Considerations for Remote Electronic Voting Over the Internet - 2001]
+(http://avirubin.com/e-voting.security.pdf)
 
 
 Independent
