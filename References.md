@@ -62,3 +62,18 @@ Videos
 ------
 [Internet Voting: Wishful Thinking?]
 (https://www.youtube.com/watch?v=Jtzfxu8kvU0)
+
+Blockchain
+----------
+ELECTRONIC VOTING SERVICE USING BLOCK-CHAIN
+Lee, Kibin; James, Joshua I; Ejeta, Tekachew Gobena; Kim, Hyoungjoong. The Journal of Digital Forensics, Security and Law : JDFSL
+
+Proposal For Secure Electronic Voting
+
+Blockchain Voting
+CS4501 ­ Cryptocurrency Cabal
+
+A Discussion of Issues related to Electronic Voting Systems based on Blockchain Technology
+
+BitCongress - Process For Blockchain Voting & Law
+
