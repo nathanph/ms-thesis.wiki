@@ -23,7 +23,8 @@ Government
 [The Future of Voting: End-to-end Verifiable Internet Voting - 2015]
 (https://www.usvotefoundation.org/sites/default/files/E2EVIV_full_report.pdf)
 
-[Counting Votes 2012: A State by State Look at Voting Technology Preparedness](http://countingvotes.org/sites/default/files/CountingVotes2012_Final_August2012.pdf)
+[Counting Votes 2012: A State by State Look at Voting Technology Preparedness]
+(http://countingvotes.org/sites/default/files/CountingVotes2012_Final_August2012.pdf)
 
 Research
 --------
@@ -37,11 +38,16 @@ Research
 
 Independent
 -----------
-[Online Voting: Rewards and Risks](http://www.atlanticcouncil.org/images/publications/Online_Voting_Rewards_and_Risks.pdf)
+[Online Voting: Rewards and Risks]
+(http://www.atlanticcouncil.org/images/publications/Online_Voting_Rewards_and_Risks.pdf)
 
-[Voting: What Is; What Could Be](http://vote.caltech.edu/documents/153/voting_what_is_what_could_be.pdf)
+[Voting: What Is; What Could Be]
+(http://vote.caltech.edu/documents/153/voting_what_is_what_could_be.pdf)
 
 *[Google Votes: A Liquid Democracy Experiment on a Corporate Social Network]()
+
+[Pretty Good Democracy]
+(https://pdfs.semanticscholar.org/07bd/11b98958f2dcaa605c9798bc459fd9b3e71c.pdf)
 
 
 Blockchain
