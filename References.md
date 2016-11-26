@@ -23,6 +23,7 @@ Government
 [The Future of Voting: End-to-end Verifiable Internet Voting - 2015]
 (https://www.usvotefoundation.org/sites/default/files/E2EVIV_full_report.pdf)
 
+[Counting Votes 2012: A State by State Look at Voting Technology Preparedness](http://countingvotes.org/sites/default/files/CountingVotes2012_Final_August2012.pdf)
 
 Research
 --------
