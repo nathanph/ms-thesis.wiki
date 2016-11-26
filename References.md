@@ -61,6 +61,8 @@ Independent
 [Pretty Good Democracy]
 (https://pdfs.semanticscholar.org/07bd/11b98958f2dcaa605c9798bc459fd9b3e71c.pdf)
 
+[Pretty Good Democracy (Transcript of Discussion)]
+(http://static.nathanph.com/uploads/2016/11/pretty-good-democracy.pdf)
 
 Blockchain
 ----------
