@@ -1,24 +1,34 @@
 Government
 ----------
-[Department of Defense: Expanding the Use of Electronic Voting Technology for UOCAVA Citizens](https://www.fvap.gov/uploads/FVAP/Reports/ivas2007.pdf)
+[Department of Defense: Expanding the Use of Electronic Voting Technology for UOCAVA Citizens]
+(https://www.fvap.gov/uploads/FVAP/Reports/ivas2007.pdf)
 
-[A comment on the May 2007 DoD report on Voting Technologies for UOCAVA Citizens](http://www.umic.pt/images/stories/publicacoes1/SERVE_Jr_v5.3.pdf)
+[A comment on the May 2007 DoD report on Voting Technologies for UOCAVA Citizens]
+(http://www.umic.pt/images/stories/publicacoes1/SERVE_Jr_v5.3.pdf)
 
-[Independent Review Final Report for the Interim Voting Assistance System (IVAS)](https://www.verifiedvoting.org/wp-content/uploads/2012/10/IVAS_FINAL.pdf)
+[Independent Review Final Report for the Interim Voting Assistance System (IVAS)]
+(https://www.verifiedvoting.org/wp-content/uploads/2012/10/IVAS_FINAL.pdf)
 
-[To Assure Pride and Confidence in the Electoral Process.](https://www.verifiedvoting.org/wp-content/uploads/2012/10/NCFER_2001.pdf)
+[To Assure Pride and Confidence in the Electoral Process.]
+(https://www.verifiedvoting.org/wp-content/uploads/2012/10/NCFER_2001.pdf)
 
-[Elections: Perspectives on Activities and Challenges Across the Nation](http://www.gao.gov/new.items/d023.pdf)
+[Elections: Perspectives on Activities and Challenges Across the Nation]
+(http://www.gao.gov/new.items/d023.pdf)
 
-[A Threat Analysis on UOCAVA Voting Systems](http://www.nist.gov/itl/vote/upload/uocava-threatanalysis-final.pdf)
+[A Threat Analysis on UOCAVA Voting Systems]
+(http://www.nist.gov/itl/vote/upload/uocava-threatanalysis-final.pdf)
 
-[Security Considerations for Remote Electronic UOCAVA Voting System](http://www.nist.gov/itl/vote/upload/NISTIR-7700-feb2011.pdf)
+[Security Considerations for Remote Electronic UOCAVA Voting System]
+(http://www.nist.gov/itl/vote/upload/NISTIR-7700-feb2011.pdf)
 
-[Attacking the Washington, D.C. Internet Voting System](https://jhalderm.com/pub/papers/dcvoting-fc12.pdf)
+[Attacking the Washington, D.C. Internet Voting System]
+(https://jhalderm.com/pub/papers/dcvoting-fc12.pdf)
 
-[Recommendations Report to the Legislative Assembly of British Columbia](https://www.verifiedvoting.org/wp-content/uploads/2014/10/CA-BC-2014-recommendations-final-report.pdf)
+[Recommendations Report to the Legislative Assembly of British Columbia]
+(https://www.verifiedvoting.org/wp-content/uploads/2014/10/CA-BC-2014-recommendations-final-report.pdf)
 
-[Internet Voting for Persons with Disabilities — Security Assessment of Vendor Proposals](https://www.verifiedvoting.org/wp-content/uploads/2014/09/Canada-2014-01543-security-report.pdf)
+[Internet Voting for Persons with Disabilities — Security Assessment of Vendor Proposals]
+(https://www.verifiedvoting.org/wp-content/uploads/2014/09/Canada-2014-01543-security-report.pdf)
 
 [The Future of Voting: End-to-end Verifiable Internet Voting - 2015]
 (https://www.usvotefoundation.org/sites/default/files/E2EVIV_full_report.pdf)
@@ -28,9 +38,11 @@ Government
 
 Research
 --------
-[Report of the National Workshop on Internet Voting: Issues and Research Agenda](https://www.verifiedvoting.org/wp-content/uploads/2012/09/NSFInternetVotingReport.pdf)
+[Report of the National Workshop on Internet Voting: Issues and Research Agenda]
+(https://www.verifiedvoting.org/wp-content/uploads/2012/09/NSFInternetVotingReport.pdf)
 
-[A Security Analysis of the Secure Electronic Registration and Voting Experiment](http://euro.ecom.cmu.edu/program/courses/tcr17-803/MinorityPaper.pdf)
+[A Security Analysis of the Secure Electronic Registration and Voting Experiment]
+(http://euro.ecom.cmu.edu/program/courses/tcr17-803/MinorityPaper.pdf)
 
 [Security Considerations for Remote Electronic Voting Over the Internet - 2001]
 (http://avirubin.com/e-voting.security.pdf)
@@ -52,10 +64,14 @@ Independent
 
 Blockchain
 ----------
-[DAOs, DACs, DAs and More: An Incomplete Terminology Guide](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/)
-[Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)
+[DAOs, DACs, DAs and More: An Incomplete Terminology Guide]
+(https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/)
 
-[Weaknesses](https://en.bitcoin.it/wiki/Weaknesses)
+[Bitcoin: A Peer-to-Peer Electronic Cash System]
+(https://bitcoin.org/bitcoin.pdf)
+
+[Weaknesses]
+(https://en.bitcoin.it/wiki/Weaknesses)
 
 *[Liquid Democracy: True Democracy for the 21st Century]()
 
@@ -69,6 +85,9 @@ Videos
 ------
 [Internet Voting: Wishful Thinking?]
 (https://www.youtube.com/watch?v=Jtzfxu8kvU0)
+
+[Pretty Good Democracy for a variety of voting schemes]
+(https://www.microsoft.com/en-us/research/video/pretty-good-democracy-for-a-variety-of-voting-schemes/)
 
 Blockchain
 ----------
