@@ -83,6 +83,9 @@ Books
 [Steal This Vote]
 (https://www.amazon.com/gp/product/1560256761/)
 
+[Real-World Electronic Voting: Design, Analysis and Deployment - Chapter 7: Practical Attacks on Real-world E-voting]
+(https://jhalderm.com/pub/papers/ch7-evoting-attacks-2016.pdf)
+
 Videos
 ------
 [Internet Voting: Wishful Thinking?]
