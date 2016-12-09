@@ -36,6 +36,9 @@ Government
 [Counting Votes 2012: A State by State Look at Voting Technology Preparedness]
 (http://countingvotes.org/sites/default/files/CountingVotes2012_Final_August2012.pdf)
 
+[Security Analysis of the Estonian Internet Voting System]
+(https://www.verifiedvoting.org/wp-content/uploads/2014/10/Estonia_2014_IVotingReport.pdf)
+
 Research
 --------
 [Report of the National Workshop on Internet Voting: Issues and Research Agenda]
